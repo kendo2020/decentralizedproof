@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy – Decentralized proof</title>
+<style>
+  :root { --testo:#231A14; --secondario:#5C4A3E; --accento:#A04A00; --bordo:#EBDDD3; --sfondo:#FFF8F4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --testo:#F0DFD6; --secondario:#D8C2B4; --accento:#FFB77C; --bordo:#3D332C; --sfondo:#1A120D; }
+  }
+  body { margin:0; background:var(--sfondo); color:var(--testo);
+         font-family:-apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height:1.6; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 48px; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:19px; margin:32px 0 8px; color:var(--accento); }
+  p, li { font-size:16px; }
+  .sotto { color:var(--secondario); margin:0 0 24px; }
+  .box { border:1px solid var(--bordo); border-left:4px solid #F7931A; border-radius:8px; padding:12px 16px; }
+  a { color:var(--accento); }
+  footer { margin-top:40px; color:var(--secondario); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Informativa sulla privacy</h1>
+  <p class="sotto">App <strong>Decentralized proof</strong> (Android, identificativo <code>com.decentralizedproof.app</code>)<br>
+  Ultimo aggiornamento: 7 dicembre 2026</p>
+
+  <div class="box">
+    <p><strong>In sintesi:</strong> i tuoi file non lasciano mai il telefono. L'app invia solo un'impronta anonima del file
+    per registrarla su Bitcoin. Non ci sono account, pubblicità, statistiche di utilizzo né tracciamento, e lo sviluppatore
+    non riceve né conserva dati personali degli utenti.</p>
+  </div>
+
+  <h2>1. Chi è responsabile</h2>
+  <p>L'app è sviluppata da <strong>Orlando Marullo</strong>. Per qualsiasi domanda o richiesta sulla privacy puoi scrivere a
+  <a href="mailto:kkendo010@gmail.com">kkendo010@gmail.com</a>.</p>
+
+  <h2>2. Cosa fa l'app</h2>
+  <p>Decentralized proof permette di dimostrare che un file (per esempio una foto o un documento) esisteva, identico, in una
+  certa data. Per farlo calcola l'impronta digitale del file e la registra sulla blockchain di Bitcoin; in cambio rilascia
+  una ricevuta che permette di verificare la prova in qualsiasi momento.</p>
+
+  <h2>3. I tuoi file</h2>
+  <ul>
+    <li>I file che scegli e le foto che scatti con l'app vengono <strong>letti solo sul telefono</strong>, per calcolarne
+    l'impronta (algoritmo SHA-256). <strong>Il contenuto dei file non viene mai inviato</strong> a nessuno.</li>
+    <li>Le foto scattate con "Scatta e registra" vengono salvate nella galleria del telefono, nell'album
+    "Decentralized proof", e restano sotto il tuo controllo.</li>
+    <li>L'impronta è un codice che identifica il file ma non permette in alcun modo di ricostruirne il contenuto.</li>
+  </ul>
+
+  <h2>4. Dati inviati a servizi esterni</h2>
+  <p>Per registrare e verificare le prove l'app si collega, tramite connessione cifrata (HTTPS), a servizi pubblici gestiti
+  da terzi:</p>
+  <ul>
+    <li><strong>Server pubblici di marcatura temporale</strong> (i "calendari" del progetto open source OpenTimestamps, gestiti
+    da opentimestamps.org e da Eternity Wall): ricevono l'impronta del file, unita a un valore casuale generato dall'app, così
+    che nemmeno questi server possano risalire all'impronta originale. Raccolgono le impronte di molti utenti e le registrano
+    insieme su Bitcoin.</li>
+    <li><strong>Servizi pubblici di consultazione della blockchain</strong> (Blockstream, blockstream.info): vengono interrogati
+    per controllare che il blocco Bitcoin indicato nella ricevuta esista davvero. Ricevono solo il riferimento al blocco.</li>
+    <li><strong>mempool.space</strong>: solo se tocchi "Vedi su mempool.space", il blocco viene aperto nel tuo browser.</li>
+  </ul>
+  <p>Come per qualsiasi collegamento a internet, questi servizi possono vedere l'indirizzo IP del telefono e trattarlo
+  secondo le proprie informative. L'app non invia nome, email, identificativi del dispositivo o altri dati personali.</p>
+
+  <h2>5. Registrazione permanente su Bitcoin</h2>
+  <p>Una volta confermata, la registrazione sulla blockchain di Bitcoin è <strong>permanente e non può essere cancellata</strong>
+  da nessuno, sviluppatore compreso. Su Bitcoin non compare né il file né la sua impronta, ma solo un valore che riassume
+  le impronte di molti utenti: non è possibile risalire al tuo file né a te.</p>
+
+  <h2>6. Dati salvati sul telefono</h2>
+  <p>L'app conserva nella propria memoria privata, sul telefono, l'elenco delle registrazioni: nome del file, impronta, date,
+  stato, ricevuta e il riferimento al file originale (per mostrarne l'anteprima). Questi dati non vengono inviati allo
+  sviluppatore.</p>
+  <ul>
+    <li>Puoi cancellarli disinstallando l'app oppure dalle impostazioni di Android ("Cancella dati" dell'app).</li>
+    <li>Se sul telefono è attivo il <strong>backup automatico di Android</strong>, questi dati possono essere inclusi nel
+    backup del tuo account Google, gestito da Google secondo le impostazioni del tuo account.</li>
+    <li>Le ricevute che salvi o condividi ("Salva ricevuta", "Condividi prova") finiscono dove scegli tu: in una cartella del
+    telefono o nell'app con cui decidi di condividerle.</li>
+  </ul>
+
+  <h2>7. Permessi usati</h2>
+  <ul>
+    <li><strong>Internet</strong>: per inviare l'impronta e verificare le prove.</li>
+    <li><strong>Fotocamera</strong>: l'app usa la fotocamera del sistema solo quando tocchi "Scatta e registra".</li>
+    <li><strong>Memoria</strong> (solo su Android 8 e 9): per salvare nella galleria le foto scattate con l'app.</li>
+  </ul>
+
+  <h2>8. Cosa l'app non fa</h2>
+  <p>Non richiede account o registrazioni, non mostra pubblicità, non usa strumenti di analisi o tracciamento, non vende né
+  cede dati a terzi.</p>
+
+  <h2>9. Minori</h2>
+  <p>L'app non è destinata ai minori di 13 anni. In ogni caso non raccoglie dati personali di alcun utente, minori compresi.</p>
+
+  <h2>10. I tuoi diritti</h2>
+  <p>Poiché lo sviluppatore non riceve né conserva dati personali degli utenti, non dispone di dati da consultare, correggere
+  o cancellare. Per qualsiasi domanda sui tuoi dati e sui diritti previsti dal Regolamento (UE) 2016/679 (GDPR) puoi
+  comunque scrivere a <a href="mailto:kkendo010@gmail.com">kkendo010@gmail.com</a>.</p>
+
+  <h2>11. Modifiche</h2>
+  <p>Questa informativa può essere aggiornata, per esempio se cambiano le funzioni dell'app. La versione in vigore è sempre
+  quella pubblicata in questa pagina, con la data dell'ultimo aggiornamento indicata in alto.</p>
+
+  <footer>Decentralized proof · Orlando Marullo · <a href="mailto:kkendo010@gmail.com">kkendo010@gmail.com</a></footer>
+</main>
+</body>
+</html>
